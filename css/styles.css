@@ -1360,3 +1360,21 @@ a {
   font-style: italic;
 }
 .baked-card p { margin: 0 0 1rem; color: var(--ink-soft); }
+.baked-card p.baked-flavors { font-size: 0.95rem; }
+.baked-flavors strong { color: var(--ink); }
+.baked-sizes {
+  list-style: none;
+  margin: 0 auto 1.25rem;
+  padding: 0;
+  max-width: 15rem;
+  text-align: left;
+}
+.baked-sizes li {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.45rem 0;
+  border-bottom: 1px dashed var(--line);
+}
+.baked-sizes li:last-child { border-bottom: 0; }
+.baked-price { font-weight: 600; color: var(--ink); }
