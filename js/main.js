@@ -246,7 +246,7 @@
       const button = form.querySelector('[type="submit"]');
       if (button) button.disabled = true;
       sendRequest({
-        _subject: "New request from B's Cozy Southern Creations",
+        _subject: form.dataset.subject || "New request from B's Cozy Southern Creations",
         name: form.elements.name.value.trim(),
         email: form.elements.email.value.trim(),
         message: form.elements.message.value.trim(),

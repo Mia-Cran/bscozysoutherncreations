@@ -82,6 +82,61 @@
 
   const page = document.body.dataset.page || "home";
   const assetRoot = page === "home" ? "" : page === "resin" ? "../" : "../../";
+  // Baked goods page: the chat only talks about bread and muffins.
+  const isBaked = document.body.dataset.page === "baked";
+  if (isBaked) {
+    Object.assign(copy.en, {
+      status: "Here to help with banana bread and muffin orders",
+      placeholder: "Ask about banana bread or muffins…",
+      chips: ["Bread flavors & prices", "Muffins", "How do I order?", "Leave a message"],
+      hello:
+        "Hi! This chat is just for Brandi’s baked goods: banana bread and muffins. What can I help you with?",
+      bread:
+        "Banana bread comes in three flavors: Original banana nut, Chocolate chip and Apple cinnamon. Sizes: Mini loaf $3.50, Small loaf $7, Large loaf $13. You can see the pans side by side under “Compare the loaf sizes” on this page.",
+      muffins:
+        "Muffins are coming soon! Flavors and prices will be posted here. Want me to pass a note to Brandi so she can let you know?",
+      buy:
+        "To order, use the form at the bottom of this page. Tell us the flavor, size, how many and the day you need it, and Brandi will follow up.",
+      price:
+        "Mini loaf $3.50, Small loaf $7, Large loaf $13. Muffin prices are coming soon.",
+      ship:
+        "Baked goods are local only: pickup, or delivery in Warner Robins, Macon, Perry and Byron. Tell us the day you need it.",
+      other:
+        "This chat is just for baked goods. For blankets, scarves, wreaths, resin and custom pieces, please use the chat or Say hello form on the main shop page.",
+      human:
+        "I can pass a note to Brandi. Send your name, email, and what you’d like (flavor, size, how many and the date).",
+      fallback:
+        "I can help with banana bread flavors, sizes and prices, muffins, or ordering. What would you like?",
+      needContact:
+        "I’ll get this to Brandi. Please send your name and email, plus the flavor, size, how many and the date you need it.",
+    });
+    Object.assign(copy.es, {
+      status: "Ayuda con pedidos de pan de plátano y muffins",
+      placeholder: "Pregunta por el pan de plátano o los muffins…",
+      chips: ["Sabores y precios del pan", "Muffins", "¿Cómo pido?", "Dejar un mensaje"],
+      hello:
+        "¡Hola! Este chat es solo para los horneados de Brandi: pan de plátano y muffins. ¿En qué te ayudo?",
+      bread:
+        "El pan de plátano viene en tres sabores: Original de plátano y nueces, Chispas de chocolate y Manzana y canela. Tamaños: Mini pan $3.50, Pan pequeño $7, Pan grande $13. Puedes ver los moldes lado a lado en “Compara los tamaños de pan” en esta página.",
+      muffins:
+        "¡Los muffins llegan pronto! Los sabores y precios se publicarán aquí. ¿Quieres que le pase una nota a Brandi para avisarte?",
+      buy:
+        "Para pedir, usa el formulario al final de esta página. Dinos el sabor, el tamaño, cuántos y el día que lo necesitas, y Brandi te contactará.",
+      price:
+        "Mini pan $3.50, Pan pequeño $7, Pan grande $13. Los precios de los muffins llegan pronto.",
+      ship:
+        "Los horneados son solo locales: recoger en persona o entrega en Warner Robins, Macon, Perry y Byron. Dinos el día que lo necesitas.",
+      other:
+        "Este chat es solo para horneados. Para cobijas, bufandas, coronas, resina y piezas a medida, usa el chat o el formulario en la página principal de la tienda.",
+      human:
+        "Puedo pasarle una nota a Brandi. Envía tu nombre, correo y lo que te gustaría (sabor, tamaño, cuántos y la fecha).",
+      fallback:
+        "Te ayudo con sabores, tamaños y precios del pan de plátano, muffins o cómo pedir. ¿Qué te gustaría?",
+      needContact:
+        "Se lo hago llegar a Brandi. Envía tu nombre y correo, y el sabor, tamaño, cuántos y la fecha.",
+    });
+  }
+
   const lang = () => (window.BscI18n?.getLang?.() === "es" ? "es" : "en");
   const t = () => copy[lang()];
 
@@ -98,6 +153,19 @@
 
   const replyFor = (text) => {
     const pack = t();
+    if (isBaked) {
+      if (has(text, ["muffin"])) return pack.muffins;
+      if (has(text, ["blanket", "throw", "scarf", "scarves", "hats", "beanie", "wreath", "resin", "custom", "cobija", "bufanda", "gorro", "corona", "resina", "medida"]))
+        return pack.other;
+      if (has(text, ["bread", "banana", "loaf", "loaves", "flavor", "size", "pan ", "pan?", "del pan", "platano", "sabor", "tamano"]))
+        return pack.bread;
+      if (has(text, ["price", "cost", "how much", "precio", "cuesta", "cuanto"])) return pack.price;
+      if (has(text, ["order", "buy", "purchase", "pedido", "pido", "comprar"])) return pack.buy;
+      if (has(text, ["deliver", "pickup", "pick up", "ship", "when", "entrega", "recoger", "envio"])) return pack.ship;
+      if (has(text, ["message", "mensaje", "contact", "email", "correo", "someone", "alguien"])) return pack.human;
+      if (has(text, ["hi", "hello", "hola", "hey"])) return pack.hello;
+      return pack.fallback;
+    }
     if (has(text, ["custom", "a medida", "medida", "colors", "colores", "size", "talla"]))
       return pack.custom;
     if (has(text, ["resin", "resina", "pour", "vaciado", "gold", "oro"])) return pack.resin;
@@ -279,7 +347,7 @@
         Accept: "application/json",
       },
       body: JSON.stringify({
-        _subject: "New chat request from B's Cozy Southern Creations",
+        _subject: isBaked ? "New BAKED GOODS chat request from B's Cozy Southern Creations" : "New chat request from B's Cozy Southern Creations",
         _template: "box",
         _captcha: "false",
         name: "Website chat",

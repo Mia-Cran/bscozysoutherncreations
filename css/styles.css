@@ -1378,3 +1378,20 @@ a {
 }
 .baked-sizes li:last-child { border-bottom: 0; }
 .baked-price { font-weight: 600; color: var(--ink); }
+
+/* Baked goods: loaf size comparison */
+.loaf-compare { max-width: 46rem; margin: 2.5rem auto 0; text-align: center; }
+.loaf-compare h2 { margin: 0 0 0.3rem; font-family: var(--font-display); font-style: italic; font-size: 2rem; }
+.loaf-compare-note { margin: 0 0 1rem; color: var(--ink-soft); }
+.loaf-compare img { display: block; width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--line); }
+.loaf-compare-labels { display: grid; grid-template-columns: 154fr 235fr 331fr; gap: 0.25rem; margin-top: 0.6rem; font-size: clamp(0.78rem, 2.8vw, 0.95rem); white-space: nowrap; }
+.loaf-compare-labels strong { display: block; color: var(--ink); }
+.form-scope { margin: -0.5rem auto 1.25rem; max-width: 32rem; font-size: 0.95rem; color: var(--ink-soft); }
+.loaf-compare .loaf-svg { display: block; width: 100%; height: auto; background: var(--paper-deep); border-radius: 12px; padding: 1rem 0.5rem 0.5rem; box-sizing: border-box; }
+.pan-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.75rem; }
+.pan-card { background: #fff; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+.pan-card img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; }
+.pan-card p { margin: 0; padding: 0.55rem 0.4rem 0.7rem; font-size: clamp(0.8rem, 2.8vw, 1rem); }
+.pan-card strong { display: block; color: var(--ink); }
+@media (max-width: 520px) { .pan-grid { grid-template-columns: 1fr; max-width: 20rem; margin: 0 auto; } }
+.pan-card .pan-count { display: block; margin-top: 0.15rem; font-size: 0.85em; color: var(--ink-soft); }
