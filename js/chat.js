@@ -94,7 +94,7 @@
       bread:
         "Banana bread comes in three flavors: Original banana nut, Chocolate chip and Apple cinnamon. Sizes: Mini loaf $3.50, Small loaf $7, Large loaf $13. You can see the pans side by side under “Compare the loaf sizes” on this page.",
       muffins:
-        "Muffins are coming soon! Flavors and prices will be posted here. Want me to pass a note to Brandi so she can let you know?",
+        "Muffins come in the same three flavors as the banana bread: Original banana nut, Chocolate chip and Apple cinnamon. Prices are coming soon! Want me to pass a note to Brandi so she can let you know?",
       buy:
         "To order, use the form at the bottom of this page. Tell us the flavor, size, how many and the day you need it, and Brandi will follow up.",
       price:
@@ -119,7 +119,7 @@
       bread:
         "El pan de plátano viene en tres sabores: Original de plátano y nueces, Chispas de chocolate y Manzana y canela. Tamaños: Mini pan $3.50, Pan pequeño $7, Pan grande $13. Puedes ver los moldes lado a lado en “Compara los tamaños de pan” en esta página.",
       muffins:
-        "¡Los muffins llegan pronto! Los sabores y precios se publicarán aquí. ¿Quieres que le pase una nota a Brandi para avisarte?",
+        "Los muffins vienen en los mismos tres sabores que el pan de plátano: Original de plátano y nueces, Chispas de chocolate y Manzana y canela. ¡Los precios llegan pronto! ¿Quieres que le pase una nota a Brandi para avisarte?",
       buy:
         "Para pedir, usa el formulario al final de esta página. Dinos el sabor, el tamaño, cuántos y el día que lo necesitas, y Brandi te contactará.",
       price:
