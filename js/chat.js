@@ -92,13 +92,13 @@
       hello:
         "Hi! This chat is just for Brandi’s baked goods: banana bread and muffins. What can I help you with?",
       bread:
-        "Banana bread comes in three flavors: Original banana nut, Chocolate chip and Apple cinnamon. Sizes: Mini loaf $3.50, Small loaf $7, Large loaf $13. You can see the pans side by side under “Compare the loaf sizes” on this page.",
+        "Banana bread comes in three flavors: Original banana nut, Chocolate chip and Apple cinnamon. Sizes: Mini loaf $3.50, or a mini loaf bundle of 8 for $15, Small loaf $7, Large loaf $13. You can see the pans side by side under “Compare the loaf sizes” on this page.",
       muffins:
-        "Muffins come in the same three flavors as the banana bread: Original banana nut, Chocolate chip and Apple cinnamon. Prices are coming soon! Want me to pass a note to Brandi so she can let you know?",
+        "Muffins come in the same three flavors as the banana bread: Original banana nut, Chocolate chip and Apple cinnamon. They’re $15 a dozen. Want to order? Use the form at the bottom of this page.",
       buy:
         "To order, use the form at the bottom of this page. Tell us the flavor, size, how many and the day you need it, and Brandi will follow up.",
       price:
-        "Mini loaf $3.50, Small loaf $7, Large loaf $13. Muffin prices are coming soon.",
+        "Mini loaf $3.50, or a mini loaf bundle of 8 for $15. Small loaf $7. Large loaf $13. Muffins are $15 a dozen.",
       ship:
         "Baked goods are local only: pickup, or delivery in Warner Robins, Macon, Perry and Byron. Tell us the day you need it.",
       other:
@@ -117,13 +117,13 @@
       hello:
         "¡Hola! Este chat es solo para los horneados de Brandi: pan de plátano y muffins. ¿En qué te ayudo?",
       bread:
-        "El pan de plátano viene en tres sabores: Original de plátano y nueces, Chispas de chocolate y Manzana y canela. Tamaños: Mini pan $3.50, Pan pequeño $7, Pan grande $13. Puedes ver los moldes lado a lado en “Compara los tamaños de pan” en esta página.",
+        "El pan de plátano viene en tres sabores: Original de plátano y nueces, Chispas de chocolate y Manzana y canela. Tamaños: Mini pan $3.50, o un paquete de 8 mini panes por $15, Pan pequeño $7, Pan grande $13. Puedes ver los moldes lado a lado en “Compara los tamaños de pan” en esta página.",
       muffins:
-        "Los muffins vienen en los mismos tres sabores que el pan de plátano: Original de plátano y nueces, Chispas de chocolate y Manzana y canela. ¡Los precios llegan pronto! ¿Quieres que le pase una nota a Brandi para avisarte?",
+        "Los muffins vienen en los mismos tres sabores que el pan de plátano: Original de plátano y nueces, Chispas de chocolate y Manzana y canela. Cuestan $15 la docena. ¿Quieres pedir? Usa el formulario al final de esta página.",
       buy:
         "Para pedir, usa el formulario al final de esta página. Dinos el sabor, el tamaño, cuántos y el día que lo necesitas, y Brandi te contactará.",
       price:
-        "Mini pan $3.50, Pan pequeño $7, Pan grande $13. Los precios de los muffins llegan pronto.",
+        "Mini pan $3.50, o un paquete de 8 mini panes por $15. Pan pequeño $7. Pan grande $13. Los muffins cuestan $15 la docena.",
       ship:
         "Los horneados son solo locales: recoger en persona o entrega en Warner Robins, Macon, Perry y Byron. Dinos el día que lo necesitas.",
       other:
