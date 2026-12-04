@@ -102,7 +102,7 @@
       ship:
         "Baked goods are local only: pickup, or delivery in Warner Robins, Macon, Perry and Byron. Tell us the day you need it.",
       other:
-        "This chat is just for baked goods. For blankets, scarves, wreaths, resin and custom pieces, please use the chat or Say hello form on the main shop page.",
+        "This chat is just for Brandi’s baked goods. Ask me about banana bread or muffins: flavors, sizes, prices or how to order!",
       human:
         "I can pass a note to Brandi. Send your name, email, and what you’d like (flavor, size, how many and the date).",
       fallback:
@@ -127,7 +127,7 @@
       ship:
         "Los horneados son solo locales: recoger en persona o entrega en Warner Robins, Macon, Perry y Byron. Dinos el día que lo necesitas.",
       other:
-        "Este chat es solo para horneados. Para cobijas, bufandas, coronas, resina y piezas a medida, usa el chat o el formulario en la página principal de la tienda.",
+        "Este chat es solo para los horneados de Brandi. Pregúntame por el pan de plátano o los muffins: sabores, tamaños, precios o cómo pedir.",
       human:
         "Puedo pasarle una nota a Brandi. Envía tu nombre, correo y lo que te gustaría (sabor, tamaño, cuántos y la fecha).",
       fallback:
